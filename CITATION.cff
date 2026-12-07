@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If this research overview or methodology is relevant to your work, please cite the official journal article below."
+title: "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems (STRIDE Overview)"
+type: dataset
+authors:
+  - family-names: "Shao"
+    given-names: "Weiyang"
+    orcid: "https://orcid.org/0009-0004-2660-0124"
+    affiliation: "Harbin Engineering University"
+  - family-names: "Liu"
+    given-names: "Long"
+    orcid: "https://orcid.org/0000-0001-7634-0763"
+    affiliation: "Harbin Engineering University"
+  - family-names: "Qu"
+    given-names: "Xiaodong"
+    affiliation: "Harbin Engineering University"
+  - family-names: "Shen"
+    given-names: "Gang"
+    orcid: "https://orcid.org/0009-0008-3115-4682"
+    affiliation: "National Key Laboratory of Marine Engine Science and Technology"
+  - family-names: "Meng"
+    given-names: "Yangqian"
+    orcid: "https://orcid.org/0009-0003-5861-1963"
+    affiliation: "National Key Laboratory of Marine Engine Science and Technology"
+  - family-names: "Liu"
+    given-names: "Dai"
+    orcid: "https://orcid.org/0000-0001-9306-940X"
+    affiliation: "Harbin Engineering University"
+preferred-citation:
+  type: article
+  title: "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems"
+  authors:
+    - family-names: "Shao"
+      given-names: "Weiyang"
+      orcid: "https://orcid.org/0009-0004-2660-0124"
+    - family-names: "Liu"
+      given-names: "Long"
+      orcid: "https://orcid.org/0000-0001-7634-0763"
+    - family-names: "Qu"
+      given-names: "Xiaodong"
+    - family-names: "Shen"
+      given-names: "Gang"
+      orcid: "https://orcid.org/0009-0008-3115-4682"
+    - family-names: "Meng"
+      given-names: "Yangqian"
+      orcid: "https://orcid.org/0009-0003-5861-1963"
+    - family-names: "Liu"
+      given-names: "Dai"
+      orcid: "https://orcid.org/0000-0001-9306-940X"
+  journal: "Energy Conversion and Management"
+  volume: 363
+  start: 121589
+  year: 2026
+  month: 5
+  doi: "10.1016/j.enconman.2026.121589"
+  url: "https://doi.org/10.1016/j.enconman.2026.121589"
