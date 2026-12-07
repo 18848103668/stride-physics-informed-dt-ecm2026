@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems (STRIDE) | Research Overview</title>
+  <meta name="description" content="Methodological overview of STRIDE (Sequential Two-stage Reconstruction for Inverse Degradation Estimation), resolving structural equifinality in 16-cylinder marine diesel engine condition monitoring via single-cylinder motoring air-path isolation and Tikhonov-regularized fuel-path inversion in 15 ms on HIL.">
+  <meta name="keywords" content="marine diesel engine, physics-informed digital twin, multi-source degradation decoupling, structural equifinality, inverse problem, Tikhonov regularization, L-curve, response surface methodology, radial basis function, hardware-in-the-loop">
+
+  <!-- Highwire Press Academic Indexing Tags -->
+  <meta name="citation_title" content="Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems">
+  <meta name="citation_author" content="Shao, Weiyang">
+  <meta name="citation_author" content="Liu, Long">
+  <meta name="citation_author" content="Qu, Xiaodong">
+  <meta name="citation_author" content="Shen, Gang">
+  <meta name="citation_author" content="Meng, Yangqian">
+  <meta name="citation_author" content="Liu, Dai">
+  <meta name="citation_publication_date" content="2026/05/21">
+  <meta name="citation_journal_title" content="Energy Conversion and Management">
+  <meta name="citation_volume" content="363">
+  <meta name="citation_firstpage" content="121589">
+  <meta name="citation_doi" content="10.1016/j.enconman.2026.121589">
+  <meta name="citation_public_url" content="https://doi.org/10.1016/j.enconman.2026.121589">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems",
+    "identifier": "https://doi.org/10.1016/j.enconman.2026.121589",
+    "sameAs": "https://doi.org/10.1016/j.enconman.2026.121589",
+    "datePublished": "2026-05-21",
+    "isPartOf": {
+      "@type": "Periodical",
+      "name": "Energy Conversion and Management",
+      "issn": "0196-8904"
+    },
+    "author": [
+      {"@type": "Person", "name": "Weiyang Shao", "identifier": "https://orcid.org/0009-0004-2660-0124"},
+      {"@type": "Person", "name": "Long Liu", "identifier": "https://orcid.org/0000-0001-7634-0763"},
+      {"@type": "Person", "name": "Xiaodong Qu"},
+      {"@type": "Person", "name": "Gang Shen", "identifier": "https://orcid.org/0009-0008-3115-4682"},
+      {"@type": "Person", "name": "Yangqian Meng", "identifier": "https://orcid.org/0009-0003-5861-1963"},
+      {"@type": "Person", "name": "Dai Liu", "identifier": "https://orcid.org/0000-0001-9306-940X"}
+    ],
+    "keywords": ["marine diesel engine", "Digital Twin", "multi-source degradation decoupling", "structural equifinality", "inverse problem", "Tikhonov regularization", "Hardware-in-the-Loop"],
+    "description": "STRIDE (Sequential Two-stage Reconstruction for Inverse Degradation Estimation) resolves structural equifinality when estimating six concurrent air-path and fuel-path degradation parameters from six standard onboard sensors on a 16-cylinder V-type common-rail marine diesel engine (270 mm bore, 1000 rpm). A hybrid Digital Twin superimposing Ridge-regularized quadratic regression with a 150-centroid K-Means RBF network is trained on 1,024 Sobol samples. Stage I isolates four valve lash and cam-phase parameters under brief single-cylinder motoring; Stage II embeds these estimates as an L-curve Tikhonov prior (lambda = 5e-5) under normal firing to reconstruct injection timing (RMSE 0.011 degCA) and cyclic fuel mass (RMSE 1.771 mg/cyc) across 100 LHS scenarios, executing in 15 ms on a Xenomai real-time Linux HIL target."
+  }
+  </script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; max-width: 920px; margin: 2.5rem auto; padding: 0 1.2rem; line-height: 1.65; color: #1e293b; }
+    h1 { font-size: 1.75rem; color: #0f172a; }
+    h2 { font-size: 1.25rem; color: #1e3a8a; border-bottom: 1px solid #e2e8f0; padding-bottom: 0.35rem; margin-top: 2rem; }
+    .meta { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 1rem 1.25rem; margin: 1.2rem 0; }
+    pre { background: #0f172a; color: #f8fafc; padding: 1rem; border-radius: 6px; overflow-x: auto; font-size: 0.88rem; }
+    a { color: #2563eb; }
+  </style>
+</head>
+<body>
+  <h1>Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems (STRIDE)</h1>
+  <div class="meta">
+    <strong>Authors:</strong> Weiyang Shao, Long Liu, Xiaodong Qu, Gang Shen, Yangqian Meng, Dai Liu*<br>
+    <strong>Journal:</strong> <em>Energy Conversion and Management</em>, Vol. 363, 2026, Article 121589<br>
+    <strong>Official DOI:</strong> <a href="https://doi.org/10.1016/j.enconman.2026.121589">https://doi.org/10.1016/j.enconman.2026.121589</a>
+  </div>
+  <h2>Methodological Summary</h2>
+  <p>Simultaneous gas-exchange and fuel-injection deterioration in marine propulsion engines creates structural equifinality under limited shipboard sensors. STRIDE combines a hybrid global-polynomial + local-RBF Digital Twin (trained on 1,024 scrambled Sobol samples of a calibrated 16V270 common-rail marine engine) with active two-stage physical decoupling: Stage I suspends fuel injection in the diagnosed cylinder to isolate four valve lash and cam-phase parameters without combustion interference; Stage II restores firing and anchors air-path states via L-curve Tikhonov regularization (&lambda; &approx; 5.0 &times; 10<sup>-5</sup>) to reconstruct fuel injection timing (RMSE 0.011 &deg;CA) and cyclic fuel mass (RMSE 1.771 mg/cyc) across 100 LHS multi-source scenarios, outperforming NSGA-III, neural networks, Bayesian Optimization, MCMC, and UKF while running in ~15 ms on a real-time HIL simulator.</p>
+  <h2>BibTeX</h2>
+  <pre>@article{Shao2026STRIDE,
+  title   = {Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems},
+  author  = {Shao, Weiyang and Liu, Long and Qu, Xiaodong and Shen, Gang and Meng, Yangqian and Liu, Dai},
+  journal = {Energy Conversion and Management},
+  volume  = {363},
+  pages   = {121589},
+  year    = {2026},
+  doi     = {10.1016/j.enconman.2026.121589}
+}</pre>
+</body>
+</html>
