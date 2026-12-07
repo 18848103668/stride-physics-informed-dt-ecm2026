@@ -5,7 +5,8 @@
 
 **Authors:** Weiyang Shao, Long Liu, Xiaodong Qu, Gang Shen, Yangqian Meng, Dai Liu\*  
 **Journal:** *Energy Conversion and Management*, Vol. 363, 2026, Article 121589  
-**DOI:** https://doi.org/10.1016/j.enconman.2026.121589
+**DOI:** https://doi.org/10.1016/j.enconman.2026.121589  
+**Open Access Technical Note (Zenodo):** https://zenodo.org/records/24923019 (DOI: https://doi.org/10.5281/zenodo.24923019)
 
 ![STRIDE Overview](assets/stride_overview.svg)
 
